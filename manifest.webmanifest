@@ -1,0 +1,22 @@
+{
+  "name": "Тима Делает — сайты для бизнеса",
+  "short_name": "Тима Делает",
+  "description": "Лендинги, сайты-визитки, корпоративные сайты и интернет-магазины под ключ.",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05070b",
+  "theme_color": "#05070b",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

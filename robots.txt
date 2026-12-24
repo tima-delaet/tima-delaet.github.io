@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tima-delaet.github.io/sitemap.xml
